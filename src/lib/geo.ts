@@ -5,6 +5,7 @@
 
 import type { Provider, Lang } from "@/lib/types";
 import adminAreasJson from "@/data/admin-areas.json";
+import townsJson from "@/data/towns.json";
 import { WEEKDAYS } from "@/lib/types";
 
 export interface LatLng {
@@ -248,6 +249,34 @@ export function filterByArea(
     (p) => haversineKm(circle.center, { lat: p.latitude, lng: p.longitude }) <= circle.radiusKm
   );
 }
+interface TownRow {
+  name: string;
+  lat: number;
+  lng: number;
+  level: number;
+  region: string;
+}
+const TOWNS: TownRow[] = (townsJson as unknown as { towns: TownRow[] }).towns;
+
+/** Nearest town/city name to a point (offline, from the official administrative capitals). */
+export function nearestTown(
+  from: LatLng,
+  maxKm = 40
+): { name: string; region: string; distanceKm: number } | null {
+  let best: TownRow | null = null;
+  let bestD = Infinity;
+  for (const t of TOWNS) {
+    const d = haversineKm(from, { lat: t.lat, lng: t.lng });
+    if (d < bestD) {
+      bestD = d;
+      best = t;
+    }
+  }
+  if (!best || bestD > maxKm) return null;
+  const bigCity = best.region === "Addis Ababa" || best.region === "Dire Dawa";
+  return { name: bigCity ? best.region : best.name, region: best.region, distanceKm: bestD };
+}
+
 /** Nearest woreda centre to a point (offline). Null when none is within 120 km. */
 export function nearestArea(
   from: LatLng

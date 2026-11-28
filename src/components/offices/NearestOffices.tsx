@@ -31,7 +31,9 @@ import {
   sortByDistance,
   nearestArea,
   areaCenter,
+  nearestTown,
 } from "@/lib/geo";
+import { fill, summaryText } from "@/lib/nearestSummary";
 import { getServices } from "@/lib/data";
 import { useAutoLocate } from "@/lib/hooks/useAutoLocate";
 import { RouteTrace } from "@/components/offices/RouteTrace";
@@ -146,6 +148,37 @@ export function NearestOffices({
           ? "serviceNone"
           : "none";
 
+  const [showAll, setShowAll] = useState(false);
+  const txt = summaryText(lang);
+  const userTown = useMemo(() => (position ? nearestTown(position) : null), [position]);
+  const userTownName = userTown?.name ?? "";
+  // "your city" = offices within about 15 km: show the 3 closest; otherwise show the single nearest one
+  const summary = useMemo(() => {
+    if (!position || providers.length === 0) return null;
+    const within = providers.filter((p) => !Number.isNaN(p.distanceKm) && p.distanceKm <= 15);
+    if (within.length > 0) return { mode: "same" as const, shown: within.slice(0, 3) };
+    return { mode: "other" as const, shown: providers.slice(0, 1) };
+  }, [position, providers]);
+  let headline = "";
+  let subline = "";
+  if (summary) {
+    const vars = { n: String(summary.shown.length), town: userTownName || txt.unknownTown, service: serviceName };
+    if (summary.mode === "same") {
+      headline = fill(
+        summary.shown.length === 1 ? (serviceName ? txt.sameOne : txt.sameOneG) : serviceName ? txt.sameMany : txt.sameManyG,
+        vars
+      );
+    } else {
+      headline = fill(serviceName ? txt.other : txt.otherG, vars);
+      const first = summary.shown[0];
+      const firstTown = nearestTown({ lat: first.latitude, lng: first.longitude });
+      subline = fill(txt.otherSub, {
+        place: firstTown?.name || first.woreda || txt.unknownPlace,
+        km: String(Math.round(first.distanceKm)),
+      });
+    }
+  }
+
   const showMapToggle = online && MAPS_KEY_PRESENT && !isLowEnd && (providers.length > 0 || !!position || !!chosenCenter);
 
   return (
@@ -180,10 +213,10 @@ export function NearestOffices({
           <div className="flex flex-wrap items-center gap-2">
             <span className="inline-flex min-h-9 items-center gap-1.5 rounded-full bg-primary/10 px-3 text-[12px] font-bold text-primary">
               <LocateFixed size={14} aria-hidden />
-              {t("geo.showingNearby")}
+              {userTownName ? fill(txt.near, { town: userTownName }) : t("geo.showingNearby")}
             </span>
             {accuracy ? (
-              <span className="text-[10.5px] text-muted-foreground">±{Math.round(accuracy)} m</span>
+              <span className="text-[10.5px] text-muted-foreground">±{accuracy >= 1000 ? Math.round(accuracy / 1000) + " km" : Math.round(accuracy) + " m"}</span>
             ) : null}
             <Button
               variant="ghost"
@@ -197,7 +230,7 @@ export function NearestOffices({
           </div>
         )}
 
-        {geoStatus === "ready" && position && roughKm > 0 && (
+        {!summary && geoStatus === "ready" && position && roughKm > 0 && (
           <p className="mt-2 flex items-start gap-1.5 text-[12px] leading-snug text-amber-800 dark:text-amber-200">
             <CircleAlert size={14} className="mt-0.5 shrink-0" aria-hidden />
             {roughText}
@@ -229,7 +262,7 @@ export function NearestOffices({
         )}
 
         {/* manual area fallback */}
-        {(geoStatus === "denied" || geoStatus === "unsupported" || manualOpen || roughKm > 0) && (
+        {(geoStatus === "denied" || geoStatus === "unsupported" || manualOpen) && (
           <div className="mt-3 border-t border-border pt-3">
             <p className="mb-2 flex items-center gap-1.5 text-[11px] font-bold text-muted-foreground">
               <MapPin size={13} aria-hidden />
@@ -298,7 +331,7 @@ export function NearestOffices({
         )}
 
         {/* small toggle to open manual selection even when location works */}
-        {geoStatus !== "denied" && geoStatus !== "unsupported" && !manualOpen && !(roughKm > 0) && (
+        {geoStatus !== "denied" && geoStatus !== "unsupported" && !manualOpen && (
           <button
             type="button"
             onClick={() => setManualOpen(true)}
@@ -390,9 +423,42 @@ export function NearestOffices({
             : t("office.allOffices")}
       </p>
 
+      {summary && (
+        <div
+          className={
+            "rounded-2xl border p-4 " +
+            (summary.mode === "same"
+              ? "border-primary/30 bg-primary/5"
+              : "border-amber-300 bg-amber-50 dark:border-amber-800 dark:bg-amber-950/40")
+          }
+        >
+          <p className="flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wide text-muted-foreground">
+            <MapPin size={13} aria-hidden />
+            {fill(txt.near, { town: userTownName || txt.unknownTown })}
+          </p>
+          <h3 className="mt-1 text-base font-extrabold leading-snug">{headline}</h3>
+          {subline ? <p className="mt-1 text-[13px] leading-snug text-muted-foreground">{subline}</p> : null}
+          {roughKm > 0 ? (
+            <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-border/60 pt-3">
+              <span className="text-[11.5px] text-amber-800 dark:text-amber-200">
+                {fill(txt.approx, { km: String(roughKm) })}
+              </span>
+              <Button
+                variant="outline"
+                size="sm"
+                className="h-8 rounded-full text-[11.5px]"
+                onClick={() => setManualOpen(true)}
+              >
+                {txt.changeArea}
+              </Button>
+            </div>
+          ) : null}
+        </div>
+      )}
+
       {/* --- list --- */}
       <div className="grid gap-3">
-        {providers.map((p) => (
+        {(summary && !showAll ? summary.shown : providers).map((p) => (
           <div key={p.id} className="grid gap-2">
             <RouteTrace provider={p} />
             <TripTracker provider={p} serviceId={serviceId} />
@@ -407,6 +473,11 @@ export function NearestOffices({
             />
           </div>
         ))}
+        {summary && providers.length > summary.shown.length ? (
+          <Button variant="outline" className="h-11 rounded-xl font-bold" onClick={() => setShowAll((v) => !v)}>
+            {showAll ? txt.showFewer : fill(txt.showAll, { n: String(providers.length) })}
+          </Button>
+        ) : null}
         {providers.length === 0 && (
           <div className="rounded-2xl border border-border bg-card p-6 text-center text-sm text-muted-foreground">
             <p>{emptyMessage(lang, emptyKind, { service: serviceName, area: areaName })}</p>
