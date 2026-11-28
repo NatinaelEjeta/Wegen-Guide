@@ -1,3 +1,3376 @@
 {
-  "providers": []
+  "providers": [
+    {
+      "id": "community-cmwynub5u0000ten4rs8k8xfv",
+      "name": {
+        "am": "መሳለሚያ አካባቢ ፖሊስ ጣቢያ",
+        "om": "Mesalemia Area Police",
+        "en": "Mesalemia Area Police"
+      },
+      "type": "police_station",
+      "serviceIds": [
+        "report-crime"
+      ],
+      "latitude": 9.033,
+      "longitude": 38.72549,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u0001ten41p2h4ot5",
+      "name": {
+        "am": "መድኃኒዓለም አካባቢ ፖሊስ ጣቢያ",
+        "om": "Medhanialem Area Police",
+        "en": "Medhanialem Area Police"
+      },
+      "type": "police_station",
+      "serviceIds": [
+        "report-crime"
+      ],
+      "latitude": 9.05064,
+      "longitude": 38.72577,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u0002ten46vk6h7ql",
+      "name": {
+        "am": "የዮሃንስ አካባቢ ፖሊስ",
+        "om": "Yohannes Area Police",
+        "en": "Yohannes Area Police"
+      },
+      "type": "police_station",
+      "serviceIds": [
+        "report-crime"
+      ],
+      "latitude": 9.04573,
+      "longitude": 38.74363,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u0003ten4l1kik3el",
+      "name": {
+        "am": "አዲሱ ገበያ አካባቢ ፖሊስ",
+        "om": "Addisu Gebeya Area Police",
+        "en": "Addisu Gebeya Area Police"
+      },
+      "type": "police_station",
+      "serviceIds": [
+        "report-crime"
+      ],
+      "latitude": 9.05716,
+      "longitude": 38.74005,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u0004ten4q069sx32",
+      "name": {
+        "am": "ለገሃር አካባቢ ፖሊስ ጣቢያ",
+        "om": "Legehar Police Station",
+        "en": "Legehar Police Station"
+      },
+      "type": "police_station",
+      "serviceIds": [
+        "report-crime"
+      ],
+      "latitude": 9.01431,
+      "longitude": 38.75177,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "+251115546267",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u0005ten4ugxjlnfg",
+      "name": {
+        "am": "ደምበል አካባቢ ፖሊስ",
+        "om": "Dembel Area Police",
+        "en": "Dembel Area Police"
+      },
+      "type": "police_station",
+      "serviceIds": [
+        "report-crime"
+      ],
+      "latitude": 9.00186,
+      "longitude": 38.7663,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u0006ten4cg3cpfg2",
+      "name": {
+        "am": "Nefas Silk Lafto Subcity Administration - Vital Statistics Branch",
+        "om": "Nefas Silk Lafto Subcity Administration - Vital Statistics Branch",
+        "en": "Nefas Silk Lafto Subcity Administration - Vital Statistics Branch"
+      },
+      "type": "civil_registry",
+      "serviceIds": [
+        "birth-certificate",
+        "marriage-certificate",
+        "divorce-registration",
+        "death-certificate"
+      ],
+      "latitude": 8.98064,
+      "longitude": 38.74933,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u0007ten4zt4q80j0",
+      "name": {
+        "am": "በልደታ ክፍለ ከተማ የመጀመሪያ ፍርድ ቤት",
+        "om": "Lideta Subcity First instance court",
+        "en": "Lideta Subcity First instance court"
+      },
+      "type": "court",
+      "serviceIds": [
+        "court-filing"
+      ],
+      "latitude": 9.00971,
+      "longitude": 38.74164,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u0008ten4zywjo2oa",
+      "name": {
+        "am": "በአቃቂ ቃሊቲ የመጀመሪያ ደረጃ ፍርድ ቤት",
+        "om": "Akaki kality First Instance Court",
+        "en": "Akaki kality First Instance Court"
+      },
+      "type": "court",
+      "serviceIds": [
+        "court-filing"
+      ],
+      "latitude": 8.89605,
+      "longitude": 38.77207,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u0009ten4152v7tqf",
+      "name": {
+        "am": "Shededi Immigration-Office And Customs",
+        "om": "Shededi Immigration-Office And Customs",
+        "en": "Shededi Immigration-Office And Customs"
+      },
+      "type": "immigration",
+      "serviceIds": [
+        "passport",
+        "visa-residence-permit"
+      ],
+      "latitude": 12.77661,
+      "longitude": 36.40747,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000aten4yi219zlr",
+      "name": {
+        "am": "የአዲስ አበባ ውሃና ፍሳሽ ባለስልጣን",
+        "om": "A.A. Water and Sewerage Authority",
+        "en": "A.A. Water and Sewerage Authority"
+      },
+      "type": "utility_office",
+      "serviceIds": [],
+      "latitude": 8.87196,
+      "longitude": 38.79273,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000bten40ot2w0m2",
+      "name": {
+        "am": "የአዲስ አበባ ከተማ መስተዳድር ጤና ቢሮ",
+        "om": "A.A. City Admin. Health Bureau",
+        "en": "A.A. City Admin. Health Bureau"
+      },
+      "type": "city_administration",
+      "serviceIds": [],
+      "latitude": 9.00679,
+      "longitude": 38.77661,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "+251115513911",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000cten4z6bgjhl3",
+      "name": {
+        "am": "ንግድ ማተሚያ ድርጅት",
+        "om": "Commercial Printing Press",
+        "en": "Commercial Printing Press"
+      },
+      "type": "trade_bureau",
+      "serviceIds": [
+        "business-license",
+        "trade-name-registration",
+        "business-closure"
+      ],
+      "latitude": 9.02658,
+      "longitude": 38.75638,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000dten4skzmyki9",
+      "name": {
+        "am": "South West Shoa Zone Higher Court",
+        "om": "South West Shoa Zone Higher Court",
+        "en": "South West Shoa Zone Higher Court"
+      },
+      "type": "court",
+      "serviceIds": [
+        "court-filing"
+      ],
+      "latitude": 8.53847,
+      "longitude": 37.97139,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000eten4mfbekvpd",
+      "name": {
+        "am": "የኢትዮጵያ እስልምና ጉዳዮች ጠቅላይ ም/ቤት",
+        "om": "The Ethiopian Islamic Affairs Supreme Council",
+        "en": "The Ethiopian Islamic Affairs Supreme Council"
+      },
+      "type": "court",
+      "serviceIds": [
+        "court-filing"
+      ],
+      "latitude": 9.01218,
+      "longitude": 38.71566,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "+251 (0) 11 372 59 65, +251 (0) 11 372 8",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000ften45fbaspvj",
+      "name": {
+        "am": "ቂርቆስ ክ/ከተማ ት/ቢሮ",
+        "om": "Kirkos Subcity Education Beauro",
+        "en": "Kirkos Subcity Education Beauro"
+      },
+      "type": "city_administration",
+      "serviceIds": [],
+      "latitude": 9.01334,
+      "longitude": 38.77416,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000gten4hqc9alvg",
+      "name": {
+        "am": "Woreada administration",
+        "om": "Woreada administration",
+        "en": "Woreada administration"
+      },
+      "type": "city_administration",
+      "serviceIds": [],
+      "latitude": 10.85091,
+      "longitude": 37.59901,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000hten4vhds9xd9",
+      "name": {
+        "am": "Municipal Office (Assosa)",
+        "om": "Municipal Office (Assosa)",
+        "en": "Municipal Office (Assosa)"
+      },
+      "type": "city_administration",
+      "serviceIds": [],
+      "latitude": 10.06463,
+      "longitude": 34.54336,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000iten4h6yz7yt5",
+      "name": {
+        "am": "Arada subcity office",
+        "om": "Arada subcity office",
+        "en": "Arada subcity office"
+      },
+      "type": "city_administration",
+      "serviceIds": [],
+      "latitude": 9.02464,
+      "longitude": 38.76776,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000jten4oyfimmk1",
+      "name": {
+        "am": "Kirkose sub city",
+        "om": "Kirkose sub city",
+        "en": "Kirkose sub city"
+      },
+      "type": "city_administration",
+      "serviceIds": [],
+      "latitude": 9.01443,
+      "longitude": 38.77325,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000kten4rl3d3m6z",
+      "name": {
+        "am": "Ethiopian Electric Utility Office",
+        "om": "Ethiopian Electric Utility Office",
+        "en": "Ethiopian Electric Utility Office"
+      },
+      "type": "utility_office",
+      "serviceIds": [],
+      "latitude": 5.94722,
+      "longitude": 43.55754,
+      "address": {
+        "am": " (Hours: 24/7)",
+        "om": " (Hours: 24/7)",
+        "en": " (Hours: 24/7)"
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000lten4xikwtd91",
+      "name": {
+        "am": "Shebelle Zone High Court",
+        "om": "Shebelle Zone High Court",
+        "en": "Shebelle Zone High Court"
+      },
+      "type": "court",
+      "serviceIds": [
+        "court-filing"
+      ],
+      "latitude": 5.95043,
+      "longitude": 43.5522,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000mten41kfpwfu0",
+      "name": {
+        "am": "Samre Wereda Administration Office",
+        "om": "Samre Wereda Administration Office",
+        "en": "Samre Wereda Administration Office"
+      },
+      "type": "woreda",
+      "serviceIds": [],
+      "latitude": 13.1853,
+      "longitude": 39.20864,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000nten4hlf5m80x",
+      "name": {
+        "am": "Alaje Woreda Administration",
+        "om": "Alaje Woreda Administration",
+        "en": "Alaje Woreda Administration"
+      },
+      "type": "woreda",
+      "serviceIds": [],
+      "latitude": 12.93579,
+      "longitude": 39.51779,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000oten48ie3dqml",
+      "name": {
+        "am": "Bekoji Revenue Authority",
+        "om": "Bekoji Revenue Authority",
+        "en": "Bekoji Revenue Authority"
+      },
+      "type": "tax_office",
+      "serviceIds": [
+        "tin-registration",
+        "tax-clearance"
+      ],
+      "latitude": 7.53387,
+      "longitude": 39.25605,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000pten4e94lbzq0",
+      "name": {
+        "am": "Woreda Adminstration",
+        "om": "Woreda Adminstration",
+        "en": "Woreda Adminstration"
+      },
+      "type": "woreda",
+      "serviceIds": [],
+      "latitude": 7.53435,
+      "longitude": 39.24952,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000qten4ns3tbmbn",
+      "name": {
+        "am": "water service",
+        "om": "water service",
+        "en": "water service"
+      },
+      "type": "utility_office",
+      "serviceIds": [],
+      "latitude": 7.53438,
+      "longitude": 39.2549,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000rten49xmwqd3u",
+      "name": {
+        "am": "Sidama Zone Trade & Industry Department",
+        "om": "Sidama Zone Trade & Industry Department",
+        "en": "Sidama Zone Trade & Industry Department"
+      },
+      "type": "trade_bureau",
+      "serviceIds": [
+        "business-license",
+        "trade-name-registration",
+        "business-closure"
+      ],
+      "latitude": 7.04944,
+      "longitude": 38.48445,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000sten41er1vmal",
+      "name": {
+        "am": "Courthouse",
+        "om": "Courthouse",
+        "en": "Courthouse"
+      },
+      "type": "court",
+      "serviceIds": [
+        "court-filing"
+      ],
+      "latitude": 7.05919,
+      "longitude": 38.49187,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000tten4kwzz36ph",
+      "name": {
+        "am": "Trade & Industry Development",
+        "om": "Trade & Industry Development",
+        "en": "Trade & Industry Development"
+      },
+      "type": "trade_bureau",
+      "serviceIds": [
+        "business-license",
+        "trade-name-registration",
+        "business-closure"
+      ],
+      "latitude": 7.04782,
+      "longitude": 38.47815,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5u000uten4c5ix0ynw",
+      "name": {
+        "am": "South Water Works Construction Enterprise",
+        "om": "South Water Works Construction Enterprise",
+        "en": "South Water Works Construction Enterprise"
+      },
+      "type": "utility_office",
+      "serviceIds": [],
+      "latitude": 7.05611,
+      "longitude": 38.49336,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v000vten4noirqaeu",
+      "name": {
+        "am": "Ethiopian Agricultural Business Corporation (EABC)",
+        "om": "Ethiopian Agricultural Business Corporation (EABC)",
+        "en": "Ethiopian Agricultural Business Corporation (EABC)"
+      },
+      "type": "trade_bureau",
+      "serviceIds": [
+        "business-license",
+        "trade-name-registration",
+        "business-closure"
+      ],
+      "latitude": 8.93775,
+      "longitude": 38.76204,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v000wten4rs81qjpn",
+      "name": {
+        "am": "Ethiopian Agricultural Business Corporation",
+        "om": "Ethiopian Agricultural Business Corporation",
+        "en": "Ethiopian Agricultural Business Corporation"
+      },
+      "type": "trade_bureau",
+      "serviceIds": [
+        "business-license",
+        "trade-name-registration",
+        "business-closure"
+      ],
+      "latitude": 13.52306,
+      "longitude": 39.47626,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v000xten4tq9pdg5w",
+      "name": {
+        "am": "Mada Village, Koyisha Kebele",
+        "om": "Mada Village, Koyisha Kebele",
+        "en": "Mada Village, Koyisha Kebele"
+      },
+      "type": "kebele",
+      "serviceIds": [
+        "kebele-id",
+        "lost-id-replacement",
+        "birth-certificate",
+        "marriage-certificate"
+      ],
+      "latitude": 7.09352,
+      "longitude": 37.17034,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v000yten401w11qjn",
+      "name": {
+        "am": "Mecha Woreda Office of Agriculture",
+        "om": "Mecha Woreda Office of Agriculture",
+        "en": "Mecha Woreda Office of Agriculture"
+      },
+      "type": "woreda",
+      "serviceIds": [],
+      "latitude": 11.41196,
+      "longitude": 37.14713,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v000zten4vmx3apz3",
+      "name": {
+        "am": "Southern Transport Bureau",
+        "om": "Southern Transport Bureau",
+        "en": "Southern Transport Bureau"
+      },
+      "type": "transport_authority",
+      "serviceIds": [
+        "drivers-license",
+        "vehicle-libre",
+        "vehicle-inspection",
+        "transport-driver-permit"
+      ],
+      "latitude": 7.05048,
+      "longitude": 38.48182,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v0010ten4u7wsr38i",
+      "name": {
+        "am": "Nifasilik k k wereda 04 admi. office",
+        "om": "Nifasilik k k wereda 04 admi. office",
+        "en": "Nifasilik k k wereda 04 admi. office"
+      },
+      "type": "woreda",
+      "serviceIds": [],
+      "latitude": 8.98623,
+      "longitude": 38.74097,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v0011ten43ybr55nh",
+      "name": {
+        "am": "Water Resource Bureau ቢሮ ማይ ሃፍቲ",
+        "om": "Water Resource Bureau ቢሮ ማይ ሃፍቲ",
+        "en": "Water Resource Bureau ቢሮ ማይ ሃፍቲ"
+      },
+      "type": "utility_office",
+      "serviceIds": [],
+      "latitude": 13.51595,
+      "longitude": 39.47313,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v0012ten44uu01ws1",
+      "name": {
+        "am": "Ethiopian Electric Utility HQ የኢትዮጵያ መብራትና ኃይል ኮርፖሬሽን",
+        "om": "Ethiopian Electric Utility HQ የኢትዮጵያ መብራትና ኃይል ኮርፖሬሽን",
+        "en": "Ethiopian Electric Utility HQ የኢትዮጵያ መብራትና ኃይል ኮርፖሬሽን"
+      },
+      "type": "utility_office",
+      "serviceIds": [],
+      "latitude": 9.03225,
+      "longitude": 38.75412,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v0013ten4un5auhxr",
+      "name": {
+        "am": "Ethiopian Revenues and Customs Authority Estern Middle Tax Payers Branch Office",
+        "om": "Ethiopian Revenues and Customs Authority Estern Middle Tax Payers Branch Office",
+        "en": "Ethiopian Revenues and Customs Authority Estern Middle Tax Payers Branch Office"
+      },
+      "type": "tax_office",
+      "serviceIds": [
+        "tin-registration",
+        "tax-clearance"
+      ],
+      "latitude": 9.01966,
+      "longitude": 38.79605,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v0014ten4srcuj6n0",
+      "name": {
+        "am": "Transport Authority  (Pay traffic fines etc)",
+        "om": "Transport Authority  (Pay traffic fines etc)",
+        "en": "Transport Authority  (Pay traffic fines etc)"
+      },
+      "type": "transport_authority",
+      "serviceIds": [
+        "drivers-license",
+        "vehicle-libre",
+        "vehicle-inspection",
+        "transport-driver-permit"
+      ],
+      "latitude": 9.01964,
+      "longitude": 38.79925,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v0015ten4fad8opgu",
+      "name": {
+        "am": "Immigration",
+        "om": "Immigration",
+        "en": "Immigration"
+      },
+      "type": "immigration",
+      "serviceIds": [
+        "passport",
+        "visa-residence-permit"
+      ],
+      "latitude": 9.60002,
+      "longitude": 43.33211,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v0016ten48ze61hxr",
+      "name": {
+        "am": "ESRS trade,industry & transport bureau",
+        "om": "ESRS trade,industry & transport bureau",
+        "en": "ESRS trade,industry & transport bureau"
+      },
+      "type": "transport_authority",
+      "serviceIds": [
+        "drivers-license",
+        "vehicle-libre",
+        "vehicle-inspection",
+        "transport-driver-permit"
+      ],
+      "latitude": 9.35121,
+      "longitude": 42.79611,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v0017ten47u5r2obb",
+      "name": {
+        "am": "The FDRE Vital Registration Agency",
+        "om": "The FDRE Vital Registration Agency",
+        "en": "The FDRE Vital Registration Agency"
+      },
+      "type": "civil_registry",
+      "serviceIds": [
+        "birth-certificate",
+        "marriage-certificate",
+        "divorce-registration",
+        "death-certificate"
+      ],
+      "latitude": 9.02992,
+      "longitude": 38.75305,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v0018ten44j1t4x5l",
+      "name": {
+        "am": "የደሴ ከተማ አስተዳደር ገቢወች ጽሕፊት ቤት",
+        "om": "የደሴ ከተማ አስተዳደር ገቢወች ጽሕፊት ቤት",
+        "en": "የደሴ ከተማ አስተዳደር ገቢወች ጽሕፊት ቤት"
+      },
+      "type": "tax_office",
+      "serviceIds": [
+        "tin-registration",
+        "tax-clearance"
+      ],
+      "latitude": 11.12488,
+      "longitude": 39.63304,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v0019ten42zhsaro5",
+      "name": {
+        "am": "የኢትዮጵያ ገቢዎችና ጉምሩክ ባለስልጣን ዋና መ/ቤት",
+        "om": "የኢትዮጵያ ገቢዎችና ጉምሩክ ባለስልጣን ዋና መ/ቤት",
+        "en": "የኢትዮጵያ ገቢዎችና ጉምሩክ ባለስልጣን ዋና መ/ቤት"
+      },
+      "type": "tax_office",
+      "serviceIds": [
+        "tin-registration",
+        "tax-clearance"
+      ],
+      "latitude": 9.01471,
+      "longitude": 38.7996,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001aten4bbxu9wcq",
+      "name": {
+        "am": "የኢትዮጵያ ንግድ ባንክ  Comercial bank",
+        "om": "የኢትዮጵያ ንግድ ባንክ  Comercial bank",
+        "en": "የኢትዮጵያ ንግድ ባንክ  Comercial bank"
+      },
+      "type": "trade_bureau",
+      "serviceIds": [
+        "business-license",
+        "trade-name-registration",
+        "business-closure"
+      ],
+      "latitude": 8.74622,
+      "longitude": 38.96701,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001bten43xn917x2",
+      "name": {
+        "am": "Revenue & Custom Jigjiga station",
+        "om": "Revenue & Custom Jigjiga station",
+        "en": "Revenue & Custom Jigjiga station"
+      },
+      "type": "tax_office",
+      "serviceIds": [
+        "tin-registration",
+        "tax-clearance"
+      ],
+      "latitude": 9.34999,
+      "longitude": 42.81989,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001cten4dvvtxqib",
+      "name": {
+        "am": "Kebele 05 administration office",
+        "om": "Kebele 05 administration office",
+        "en": "Kebele 05 administration office"
+      },
+      "type": "kebele",
+      "serviceIds": [
+        "kebele-id",
+        "lost-id-replacement",
+        "birth-certificate",
+        "marriage-certificate"
+      ],
+      "latitude": 9.35444,
+      "longitude": 42.80067,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001dten4ifyho2zz",
+      "name": {
+        "am": "South Transport Office",
+        "om": "South Transport Office",
+        "en": "South Transport Office"
+      },
+      "type": "transport_authority",
+      "serviceIds": [
+        "drivers-license",
+        "vehicle-libre",
+        "vehicle-inspection",
+        "transport-driver-permit"
+      ],
+      "latitude": 7.05061,
+      "longitude": 38.48166,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001eten4hn3ozyga",
+      "name": {
+        "am": "Gulele Subcity wereda 5 youth playing center",
+        "om": "Gulele Subcity wereda 5 youth playing center",
+        "en": "Gulele Subcity wereda 5 youth playing center"
+      },
+      "type": "woreda",
+      "serviceIds": [],
+      "latitude": 9.05655,
+      "longitude": 38.75254,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001ften4n68hgl21",
+      "name": {
+        "am": "Enseno 01 kebele",
+        "om": "Enseno 01 kebele",
+        "en": "Enseno 01 kebele"
+      },
+      "type": "kebele",
+      "serviceIds": [
+        "kebele-id",
+        "lost-id-replacement",
+        "birth-certificate",
+        "marriage-certificate"
+      ],
+      "latitude": 8.06307,
+      "longitude": 38.47264,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001gten4ru3mw8u2",
+      "name": {
+        "am": "Registrar office",
+        "om": "Registrar office",
+        "en": "Registrar office"
+      },
+      "type": "civil_registry",
+      "serviceIds": [
+        "birth-certificate",
+        "marriage-certificate",
+        "divorce-registration",
+        "death-certificate"
+      ],
+      "latitude": 13.51072,
+      "longitude": 39.46893,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001hten4pziu5oea",
+      "name": {
+        "am": "Tax and revenue authority",
+        "om": "Tax and revenue authority",
+        "en": "Tax and revenue authority"
+      },
+      "type": "tax_office",
+      "serviceIds": [
+        "tin-registration",
+        "tax-clearance"
+      ],
+      "latitude": 6.40697,
+      "longitude": 38.30387,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001iten47x82wvko",
+      "name": {
+        "am": "የአዲስ አበባ መንገዶች ና ትራንስፖርት ቢሮ፡ መገናኛ",
+        "om": "የአዲስ አበባ መንገዶች ና ትራንስፖርት ቢሮ፡ መገናኛ",
+        "en": "የአዲስ አበባ መንገዶች ና ትራንስፖርት ቢሮ፡ መገናኛ"
+      },
+      "type": "transport_authority",
+      "serviceIds": [
+        "drivers-license",
+        "vehicle-libre",
+        "vehicle-inspection",
+        "transport-driver-permit"
+      ],
+      "latitude": 9.01936,
+      "longitude": 38.79982,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001jten4prqob98k",
+      "name": {
+        "am": "Lafto Kebele Office",
+        "om": "Lafto Kebele Office",
+        "en": "Lafto Kebele Office"
+      },
+      "type": "kebele",
+      "serviceIds": [
+        "kebele-id",
+        "lost-id-replacement",
+        "birth-certificate",
+        "marriage-certificate"
+      ],
+      "latitude": 8.94609,
+      "longitude": 38.74627,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001kten4ybornz4j",
+      "name": {
+        "am": "Kelisha Kebele Office",
+        "om": "Kelisha Kebele Office",
+        "en": "Kelisha Kebele Office"
+      },
+      "type": "kebele",
+      "serviceIds": [
+        "kebele-id",
+        "lost-id-replacement",
+        "birth-certificate",
+        "marriage-certificate"
+      ],
+      "latitude": 13.64541,
+      "longitude": 39.72321,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001lten4dqgqr1q6",
+      "name": {
+        "am": "Ethiopian Federal Transport Authority",
+        "om": "Ethiopian Federal Transport Authority",
+        "en": "Ethiopian Federal Transport Authority"
+      },
+      "type": "transport_authority",
+      "serviceIds": [
+        "drivers-license",
+        "vehicle-libre",
+        "vehicle-inspection",
+        "transport-driver-permit"
+      ],
+      "latitude": 9.00584,
+      "longitude": 38.74493,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001mten44wl4byoj",
+      "name": {
+        "am": "በሆጤ ክፍለ ከተማ የዳውዶ 07 ቀበሌ ጸ/ቤት",
+        "om": "በሆጤ ክፍለ ከተማ የዳውዶ 07 ቀበሌ ጸ",
+        "en": "በሆጤ ክፍለ ከተማ የዳውዶ 07 ቀበሌ ጸ"
+      },
+      "type": "kebele",
+      "serviceIds": [
+        "kebele-id",
+        "lost-id-replacement",
+        "birth-certificate",
+        "marriage-certificate"
+      ],
+      "latitude": 11.13115,
+      "longitude": 39.63268,
+      "address": {
+        "am": " (Hours: Mo-Fr 02:30-23:30)",
+        "om": " (Hours: Mo-Fr 02:30-23:30)",
+        "en": " (Hours: Mo-Fr 02:30-23:30)"
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001nten4dt2o1iub",
+      "name": {
+        "am": "ኮልፌ ቀራንዬ ክ/ከተማ ህንፃ",
+        "om": "ኮልፌ ክ/ከተማ መሬት አስተዳደር",
+        "en": "ኮልፌ ክ/ከተማ መሬት አስተዳደር"
+      },
+      "type": "land_registry",
+      "serviceIds": [
+        "land-title-deed",
+        "property-transfer",
+        "land-lease-registration",
+        "urban-land-holding"
+      ],
+      "latitude": 9.00243,
+      "longitude": 38.69858,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001oten45u831w6t",
+      "name": {
+        "am": "Immigration",
+        "om": "Immigration",
+        "en": "Immigration"
+      },
+      "type": "immigration",
+      "serviceIds": [
+        "passport",
+        "visa-residence-permit"
+      ],
+      "latitude": 9.03134,
+      "longitude": 38.76135,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001pten4om4dr9xq",
+      "name": {
+        "am": "የአዲስ አበባ ከተማ አስተዳደር መሬት ልማት አስተዳደር ቢሮ",
+        "om": "የአዲስ አበባ ከተማ አስተዳደር መሬት ልማት አስተዳደር ቢሮ",
+        "en": "የአዲስ አበባ ከተማ አስተዳደር መሬት ልማት አስተዳደር ቢሮ"
+      },
+      "type": "land_registry",
+      "serviceIds": [
+        "land-title-deed",
+        "property-transfer",
+        "land-lease-registration",
+        "urban-land-holding"
+      ],
+      "latitude": 9.01616,
+      "longitude": 38.79318,
+      "address": {
+        "am": "Haile Gebresellasie Avenue",
+        "om": "Haile Gebresellasie Avenue",
+        "en": "Haile Gebresellasie Avenue"
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001qten49ht1sbzq",
+      "name": {
+        "am": "አዲስ ከተማ ክፍለከተማ መሬት አሰተዳደር Addis keteme subcity administrator",
+        "om": "አዲስ ከተማ ክፍለከተማ መሬት አሰተዳደር Addis keteme subcity administrator",
+        "en": "አዲስ ከተማ ክፍለከተማ መሬት አሰተዳደር Addis keteme subcity administrator"
+      },
+      "type": "land_registry",
+      "serviceIds": [
+        "land-title-deed",
+        "property-transfer",
+        "land-lease-registration",
+        "urban-land-holding"
+      ],
+      "latitude": 9.04805,
+      "longitude": 38.72122,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001rten4s1wvyecm",
+      "name": {
+        "am": "የፌደራል የከተማ መሬትና መሬት ነክ ንብረት ምዝገባ ኤጀንሲ",
+        "om": "የፌደራል የከተማ መሬትና መሬት ነክ ንብረት ምዝገባ ኤጀንሲ",
+        "en": "የፌደራል የከተማ መሬትና መሬት ነክ ንብረት ምዝገባ ኤጀንሲ"
+      },
+      "type": "land_registry",
+      "serviceIds": [
+        "land-title-deed",
+        "property-transfer",
+        "land-lease-registration",
+        "urban-land-holding"
+      ],
+      "latitude": 9.01659,
+      "longitude": 38.75025,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001sten4l7hlljoq",
+      "name": {
+        "am": "Landher Health Post",
+        "om": "Landher Health Post",
+        "en": "Landher Health Post"
+      },
+      "type": "land_registry",
+      "serviceIds": [
+        "land-title-deed",
+        "property-transfer",
+        "land-lease-registration",
+        "urban-land-holding"
+      ],
+      "latitude": 7.57782,
+      "longitude": 45.85744,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001tten4u2dvgdpz",
+      "name": {
+        "am": "camp milishaa",
+        "om": "camp milishaa",
+        "en": "camp milishaa"
+      },
+      "type": "civil_registry",
+      "serviceIds": [
+        "birth-certificate",
+        "marriage-certificate",
+        "divorce-registration",
+        "death-certificate"
+      ],
+      "latitude": 9.35195,
+      "longitude": 42.40263,
+      "address": {
+        "am": "Obsa Road, funyanbira",
+        "om": "Obsa Road, funyanbira",
+        "en": "Obsa Road, funyanbira"
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001uten4l5yvcmd9",
+      "name": {
+        "am": "Waajira Daldalaa",
+        "om": "Waajira Daldalaa",
+        "en": "Waajira Daldalaa"
+      },
+      "type": "civil_registry",
+      "serviceIds": [
+        "birth-certificate",
+        "marriage-certificate",
+        "divorce-registration",
+        "death-certificate"
+      ],
+      "latitude": 9.35479,
+      "longitude": 42.39825,
+      "address": {
+        "am": "Gursum Road, funyanbira",
+        "om": "Gursum Road, funyanbira",
+        "en": "Gursum Road, funyanbira"
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001vten4b0jvlck8",
+      "name": {
+        "am": "ኮልፌ ቀራንዮ ክ/ከተማ መሬት አስተዳደር ጽ/ቤት",
+        "om": "ኮልፌ ቀራንዮ ክ/ከተማ መሬት አስተዳደር ጽ/ቤት",
+        "en": "ኮልፌ ቀራንዮ ክ/ከተማ መሬት አስተዳደር ጽ/ቤት"
+      },
+      "type": "land_registry",
+      "serviceIds": [
+        "land-title-deed",
+        "property-transfer",
+        "land-lease-registration",
+        "urban-land-holding"
+      ],
+      "latitude": 9.00245,
+      "longitude": 38.69884,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001wten4hkk1iym1",
+      "name": {
+        "am": "Moyale One Stop Border Post Immigration offices",
+        "om": "Moyale One Stop Border Post Immigration offices",
+        "en": "Moyale One Stop Border Post Immigration offices"
+      },
+      "type": "immigration",
+      "serviceIds": [
+        "passport",
+        "visa-residence-permit"
+      ],
+      "latitude": 3.52537,
+      "longitude": 39.05264,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001xten44gjkg5qw",
+      "name": {
+        "am": "የኢሚግሬሽንና ዜግነት አገልግሎት",
+        "om": "የኢሚግሬሽንና ዜግነት አገልግሎት",
+        "en": "የኢሚግሬሽንና ዜግነት አገልግሎት"
+      },
+      "type": "immigration",
+      "serviceIds": [
+        "passport",
+        "visa-residence-permit"
+      ],
+      "latitude": 7.6758,
+      "longitude": 36.82671,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001yten4cuyvjyn5",
+      "name": {
+        "am": "Immigration office Tigray",
+        "om": "Immigration office Tigray",
+        "en": "Immigration office Tigray"
+      },
+      "type": "immigration",
+      "serviceIds": [
+        "passport",
+        "visa-residence-permit"
+      ],
+      "latitude": 13.49255,
+      "longitude": 39.46615,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    },
+    {
+      "id": "community-cmwynub5v001zten4x68q0gjn",
+      "name": {
+        "am": "MIT Registrat",
+        "om": "MIT Registrat",
+        "en": "MIT Registrat"
+      },
+      "type": "civil_registry",
+      "serviceIds": [
+        "birth-certificate",
+        "marriage-certificate",
+        "divorce-registration",
+        "death-certificate"
+      ],
+      "latitude": 13.45728,
+      "longitude": 39.48971,
+      "address": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "landmark": {
+        "am": "",
+        "om": "",
+        "en": ""
+      },
+      "region": "",
+      "zone": "",
+      "woreda": "",
+      "phone": "",
+      "workingHours": {
+        "mon": "",
+        "tue": "",
+        "wed": "",
+        "thu": "",
+        "fri": "",
+        "sat": "",
+        "sun": ""
+      },
+      "lunchBreak": "",
+      "typicalBusyDays": [],
+      "accessibility": [],
+      "verifiedDate": "",
+      "verifiedBy": "unverified community suggestion",
+      "source": "community-suggestion",
+      "status": "active",
+      "isSample": false,
+      "offersOnline": false
+    }
+  ]
 }

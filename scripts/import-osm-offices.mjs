@@ -13,6 +13,7 @@ const num = (n, d) => {
 const WRITE = flag("--write");
 const REFRESH = flag("--refresh");
 const ONLY_TYPED = flag("--only-typed");
+const TYPE = (args.find((x) => x.startsWith("--type=")) || "").split("=")[1];
 const PER_REGION = num("--per-region", Infinity);
 const PER_TYPE = num("--per-type", Infinity); // max per type inside each region
 const LIMIT = num("--limit", Infinity);
@@ -121,6 +122,7 @@ for (const el of data.elements) {
   if (existing.has(ref)) { skipped.already++; continue; }
   const type = typeOf(t);
   if (ONLY_TYPED && type === "other") { skipped.untyped++; continue; }
+  if (TYPE && type !== TYPE) continue;
 
   const parts = name.split("|").map((s) => s.trim()).filter(Boolean);
   const latinPart = parts.find((s) => !hasEthiopic(s));
