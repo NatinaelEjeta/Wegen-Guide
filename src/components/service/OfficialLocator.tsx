@@ -15,6 +15,7 @@ interface Locator {
   phone?: string;
   ussd?: string;
   address?: string;
+  searchQuery?: string;
 }
 const LOCATORS = locators as unknown as Record<string, Locator>;
 
@@ -26,6 +27,8 @@ const TEXT = {
     office: "Program office",
     call: "Call",
     hotline: "USSD hotline",
+    search: "Search Ethio telecom centres near me",
+    searchNote: "Opens Google Maps (it uses your device location, not this app). Only selected centres offer Fayda, so confirm before you go.",
   },
   am: {
     title: "ይፋዊ የምዝገባ ቦታዎች",
@@ -34,6 +37,8 @@ const TEXT = {
     office: "የፕሮግራሙ ቢሮ",
     call: "ደውል",
     hotline: "USSD የስልክ መስመር",
+    search: "በአቅራቢያዬ ያሉ የኢትዮ ቴሌኮም ማዕከላትን ፈልግ",
+    searchNote: "Google Mapsን ይከፍታል (ቦታዎን የሚጠቀመው መሣሪያዎ እንጂ ይህ መተግበሪያ አይደለም)። ፋይዳ የሚሰጡት የተመረጡ ማዕከላት ብቻ ናቸው፤ ከመሄድዎ በፊት ያረጋግጡ።",
   },
   om: {
     title: "Bakkeewwan galmee idilee",
@@ -42,6 +47,8 @@ const TEXT = {
     office: "Waajjira sagantaa",
     call: "Bilbili",
     hotline: "Lakkoofsa USSD",
+    search: "Giddugala Ethio telecom naannoo koo barbaadi",
+    searchNote: "Google Maps ni banama (iddoo kee meeshaan kee fayyadama malee appii kun miti). Giddugalleen filataman qofa Fayda ni kennu; osoo hin deemin mirkaneeffadhu.",
   },
 } as const;
 
@@ -67,6 +74,20 @@ export function OfficialLocator({ serviceId }: { serviceId: string }) {
         <ExternalLink size={15} aria-hidden />
         {s.open}
       </a>
+      {loc.searchQuery ? (
+        <div className="space-y-1">
+          <a
+            href={"https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(loc.searchQuery)}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex h-11 w-full items-center justify-center gap-2 rounded-xl border border-border bg-card px-4 text-[13px] font-bold"
+          >
+            <MapPin size={15} aria-hidden />
+            {s.search}
+          </a>
+          <p className="text-[11px] leading-snug text-muted-foreground">{s.searchNote}</p>
+        </div>
+      ) : null}
       {loc.address || loc.phone || loc.ussd ? (
         <div className="mt-1 space-y-1 border-t border-border/60 pt-2 text-[12px]">
           {loc.address ? (
